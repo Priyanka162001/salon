@@ -1,0 +1,187 @@
+/* ====== General Page Styling ====== */
+.book-appointments {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* ====== Appointment Card ====== */
+.booking-container {
+  background: #fff;
+  width: 100%;
+  max-width: 650px;
+  border-radius: 24px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+  padding: 45px 40px;
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+/* ====== Heading ====== */
+.booking-container h2 {
+  text-align: center;
+  font-size: 30px;
+  color: #222;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+/* ====== Step Progress ====== */
+.steps {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #f3f3f3;
+  padding-bottom: 10px;
+}
+
+.step {
+  flex: 1;
+  text-align: center;
+  font-weight: 500;
+  color: #999;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.step.active {
+  color: #ff6b6b;
+  font-weight: 600;
+  border-bottom: 3px solid #ff6b6b;
+}
+
+/* ====== Step Content ====== */
+.step-content {
+  margin-top: 25px;
+  animation: slideIn 0.5s ease;
+}
+
+.step-content h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 22px;
+}
+
+/* ====== Options Grid ====== */
+.service-options, .stylist-selection, .time-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 15px;
+}
+
+/* ====== Option Buttons ====== */
+.option-btn, .stylist-option {
+  padding: 15px 12px;
+  text-align: center;
+  border: 2px solid #f0f0f0;
+  background: #fafafa;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.option-btn:hover,
+.stylist-option:hover {
+  border-color: #ff6b6b;
+  background: #fff5f5;
+  transform: translateY(-3px);
+}
+
+.option-btn.selected,
+.stylist-option.selected {
+  background: #ff6b6b;
+  color: #fff;
+  border-color: #ff6b6b;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+}
+
+/* ====== Inputs ====== */
+.date-picker {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+input[type="date"] {
+  padding: 12px 15px;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 16px;
+  width: 100%;
+  transition: 0.3s ease;
+}
+
+input[type="date"]:focus {
+  border-color: #ff6b6b;
+  background: #fff7f7;
+}
+
+/* ====== Buttons ====== */
+.navigation-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.btn {
+  background: #ff6b6b;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: #ff5252;
+  transform: scale(1.05);
+}
+
+.btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* ====== Confirmation Section ====== */
+.confirmation {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.confirmation p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* ====== Animations ====== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ====== Responsive ====== */
+@media (max-width: 600px) {
+  .booking-container {
+    padding: 25px 20px;
+  }
+  .booking-container h2 {
+    font-size: 22px;
+  }
+  .option-btn, .stylist-option {
+    font-size: 14px;
+    padding: 12px;
+  }
+}

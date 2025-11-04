@@ -1,0 +1,45 @@
+.small-footer {
+  background: linear-gradient(135deg, #1c1f26, #2e2f3a);
+  color: #eaeaea;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.9rem;
+  font-family: 'Poppins', sans-serif;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+.small-footer p {
+  margin: 0.3rem 0;
+  color: #ccc;
+}
+
+/* Contact Section */
+.footer-contact {
+  margin-top: 0.4rem;
+}
+
+.footer-contact a {
+  color: #ff6b6b;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.footer-contact a:hover {
+  color: #ff4b4b;
+}
+
+@media (max-width: 768px) {
+  .small-footer {
+    font-size: 0.85rem;
+    padding: 0.8rem 0;
+  }
+
+  .footer-contact a {
+    display: inline-block;
+    margin: 0 3px;
+  }
+}

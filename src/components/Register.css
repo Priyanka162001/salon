@@ -1,0 +1,168 @@
+/* Fullscreen layout */
+.register-container {
+  display: flex;
+  height: 100vh;           /* full screen height */
+  width: 100vw;            /* full screen width */
+  overflow: hidden;        /* remove scrollbars */
+}
+
+/* Left side - image */
+.register-left {
+  flex: 2;
+  height: 100%;
+}
+
+.register-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Right side - form area */
+.register-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #ffffff;
+  padding: 1.5rem;
+  overflow: hidden;        /* prevent vertical scroll */
+}
+
+/* Register box */
+.register-box {
+  width: 80%;
+  max-width: 400px;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.register-box h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* Input groups */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+}
+
+.input-group label {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  color: #333;
+}
+
+.input-group input,
+.input-group select {
+  padding: 0.5rem;
+  border: 1.8px solid #ccc;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  outline: none;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #ff6b6b;
+}
+
+/* Two-column row for name/passwords */
+.input-row {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+/* Smaller width for these fields */
+.input-row .input-group input {
+  width: 100%;  /* reduced box width */
+}
+
+/* Checkbox */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.checkbox-group a {
+  color: #ff6b6b;
+  text-decoration: none;
+}
+
+.checkbox-group a:hover {
+  text-decoration: underline;
+}
+
+/* Button */
+.register-btn {
+  width: 100%;
+  background: #ff6b6b;
+  color: #fff;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.register-btn:hover {
+  opacity: 0.9;
+}
+
+/* Login link */
+.login-link {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+
+.login-link a {
+  color: #ff6b6b;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .register-container {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .register-left {
+    height: 220px;
+  }
+
+  .register-right {
+    padding: 2rem 1rem;
+  }
+
+  .register-box {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .input-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .input-row .input-group input {
+    width: 100%;
+  }
+}

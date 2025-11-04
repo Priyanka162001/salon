@@ -1,0 +1,157 @@
+.view-stylists {
+  padding: 2rem 0;
+  min-height: calc(100vh - 80px);
+  background: #f9fafc;
+}
+
+.stylists-content {
+  text-align: center;
+}
+
+.stylists-content h1 {
+  font-size: 2.2rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.stylists-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 1.2rem;
+}
+
+/* --- Card Styling --- */
+.stylist-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.stylist-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* --- Image Section --- */
+.stylist-image {
+  height: 180px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.image-overlay {
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+  width: 100%;
+  padding: 1rem;
+  position: absolute;
+  bottom: 0;
+  text-align: center;
+}
+
+.stylist-name {
+  color: white;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+/* --- Info Section --- */
+.stylist-info {
+  padding: 1rem 1.2rem;
+  text-align: left; /* Aligns all text inside to the left */
+}
+
+.stylist-info h3 {
+  color: #333;
+  margin-bottom: 0.3rem;
+  font-size: 1.1rem;
+  text-align: left; /* Ensures heading aligns left */
+}
+
+.specialty {
+  color: #ff6b6b;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+  text-align: left;
+}
+
+.experience {
+  color: #777;
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+/* --- Bio --- */
+.bio {
+  color: #555;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin-bottom: 0.8rem;
+  text-align: left;
+}
+
+.read-more {
+  color: #ff6b6b;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* --- Services --- */
+.services h4 {
+  color: #333;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.services-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.service-tag {
+  background: black;
+  color: white;
+  padding: 0.25rem 0.6rem;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+/* --- Button --- */
+.book-stylist-btn {
+  width: 100%;
+  padding: 0.6rem;
+  background: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.book-stylist-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(255, 107, 107, 0.3);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .stylists-grid {
+    grid-template-columns: 1fr;
+  }
+}
